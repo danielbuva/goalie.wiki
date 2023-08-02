@@ -39,7 +39,7 @@
 ## Future Features
 
 ***
-### **8. Communities **
+### **8. Communities**
 * Logged in users can create and delete communities.
 * Logged in users can send invitations to other users to join a community.
 
